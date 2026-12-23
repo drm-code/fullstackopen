@@ -18,4 +18,6 @@ sequenceDiagram
 
     UI->>API: GET https://studies.cs.helsinki.fi/exampleapp/data.json
     API-->>UI: Array of notes 
+
+    UI-->>User: Display notes
 ```
